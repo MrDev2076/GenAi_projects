@@ -1,0 +1,11 @@
+sex,race,label,pred
+Male,White,1,1
+Male,White,1,1
+Male,Black,1,0
+Female,White,1,1
+Female,Black,0,0
+Male,Black,1,0
+Female,White,1,1
+Male,White,1,1
+Female,Black,1,0
+Male,White,0,1

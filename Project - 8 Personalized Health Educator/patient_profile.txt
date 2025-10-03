@@ -1,0 +1,4 @@
+Name: Jane Doe
+Age: 78
+Condition: Type 2 Diabetes
+Doctor Notes: Patient expresses high anxiety regarding insulin injections. Emphasize simple, routine steps and the importance of foot care.
